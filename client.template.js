@@ -1095,7 +1095,10 @@ html.${DOC_CLASS}[data-windows-titlebar] [class$="_centerCol"] {
 /* DSH fades scrolling content into an opaque panel colour. With a translucent
    panel that overlay reads as a grey wash at the bottom of the sidebar and the
    conversation. Drop the overlay and fade the content itself instead. */
-html.${DOC_CLASS} [class*="_fade"] { background-image: none !important; }
+html.${DOC_CLASS} [class*="_fade"],
+html.${DOC_CLASS} [class*="scrollFade"] {
+  background-image: none !important;
+}
 html.${DOC_CLASS} [class*="_treeBody"] {
   -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), rgba(0, 0, 0, 0));
   mask-image: linear-gradient(to bottom, #000 calc(100% - 26px), rgba(0, 0, 0, 0));
